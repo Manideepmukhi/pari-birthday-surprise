@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff7cf" />
+  <title>Happy Birthday, Paru! 🙃🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkles" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content hero-compact">
+        <span class="eyebrow"><span class="tiny-star">✦</span> TODAY IS ALL ABOUT YOU <span class="tiny-star">✦</span></span>
+        <div class="flower-stamp allamanda-flower" aria-label="Mini allamanda flower"></div>
+        <h1>HAPPY BIRTHDAY<br><em>PARU! 🙃🎂</em></h1>
+        <p class="typing-line" id="typed"></p>
+        <div class="hero-memory-layout">
+          <div class="hero-side-photos left-photos">
+            <img src="images/1000247607.jpg" alt="A happy selfie memory">
+            <img src="images/1000226426.jpg" alt="Pari with a puppy">
+          </div>
+          <div class="hero-center">
+            <p class="hero-note">Wishing you endless happiness, big wins, less gussa and all the love you deserve. 💛</p>
+            <div class="birthday-tease">
+              <span class="birthday-chip"> 🎂</span>
+              <p><strong></strong>happy birthday PARI alsi wali pari,sorry asli wali pari🙃</p>
+              <span class="birthday-subnote">khoob enjoy kro family k saath aaj 😂</span>
+            </div>
+            <button class="primary-btn" id="beginBtn">Open your birthday wishes <span>↗</span></button>
+            <div class="scroll-hint">yeh special tumahre liye h <span>♡</span></div>
+          </div>
+          <div class="hero-side-photos right-photos">
+            <img src="images/1000247608.jpg" alt="Pari dressed up">
+            <img src="images/1000218121.jpg" alt="Pari cuddling a dog">
+          </div>
+        </div>
+      </div>
+      <span class="decor decor-left">✳</span><span class="decor decor-right allamanda-flower" aria-label="Mini allamanda flower"></span>
+    </section>
+
+    <section class="screen reasons" id="reasons">
+      <div class="section-top"><span class="eyebrow">A FEW BIRTHDAY TRUTHS</span><span class="step">01 / 03</span></div>
+      <div class="section-heading"><span class="handwritten">birthday special...</span><h2>Six wishes<br><em>for you, Pari.</em></h2><p>Tap the button. Birthday blessings and a little teasing included. <span class="allamanda-flower inline-allamanda" aria-label="Mini allamanda flower"></span></p></div>
+      <div class="reason-stage">
+        <div class="reason-card" id="reasonCard"><div class="reason-icon allamanda-flower" id="reasonIcon" aria-label="Mini allamanda flower"></div><p id="reasonText">Your birthday wish is waiting...</p><span class="card-sparkle">✧</span></div>
+        <div class="reason-count" id="reasonCount">A BIRTHDAY WISH FOR YOU</div>
+      </div>
+      <button class="primary-btn" id="reasonBtn">One more wish <span>♡</span></button>
+    </section>
+
+    <section class="screen memories" id="memories">
+      <div class="section-top"><span class="eyebrow">THE BIRTHDAY MEMORY LANE</span><span class="step">02 / 03</span></div>
+      <div class="section-heading memory-heading"></h2><p>Your birthday deserves a whole gallery of memories.</p></div>
+      <div class="gallery-intro"><span>A little collection of Pari </span><p>Scroll through, smile a little, and pretend you don't love the attention.</p></div>
+      <div class="gallery" id="gallery"></div>
+      <button class="text-btn" id="toFinalBtn">Your birthday letter <span>→</span></button>
+    </section>
+
+    <section class="screen finale" id="finale">
+      <div class="finale-card">
+        <span class="finale-flower allamanda-flower" aria-label="Mini allamanda flower"></span>
+        <span class="eyebrow">A BIRTHDAY LETTER FOR PARI</span>
+        <h2>Happy Birthday,<br><em>Pari! 🎂</em></h2>
+        <p>Kaash aaj tumhara birthday saath celebrate kar paate, but I’m genuinely happy ki tum apni family ke saath celebrate kar rahi ho❤️ I wish hai ki tum har saal apna birthday apni family ke saath hi celebrate karo — hamesha sab khush aur saath rahein. 🧿</p>
+        <p>Tum gusse wali ho, dominating ho, chillati ho, jhagda karti ho, kabhi-kabhi suna bhi deti ho… 😂 Aur phir poochti ho, “Kya main tone down karun ya thoda change ho jaun?” Bilkul nahi! Tum jaisi ho, waisi hi rehna. Trust me, you are perfect just the way you are. 💛</p>
+        <p>Bahut kuch karne ka talent hai tum mein, bas thodi aalsi ho. 😭 Koi baat nahi, milke tumhara saara aalas pit-pit ke khatam kar denge. Tum apne saare dreams poore karo, placement lo, aur ek din apna dog shelter bhi kholo. 🐶🐾</p>
+        <p class="final-line">Happy Birthday, Pari! 🎂 Aaj mujhe bhi thoda yaad kar lena… akela hoon yahan. 🥲😂 Enjoy your day, madamji❤️</p>
+        <div class="signature">PUTKU</div>
+        <button class="restart-btn" id="restartBtn">Celebrate all over again ↺</button>
+      </div>
+      <div class="confetti-word">HAPPY BIRTHDAY PARI ✦ KEEP SHINING ✦ HAPPY BIRTHDAY PARI ✦</div>
+    </section>
+  </main>
+  <div class="progress-dots" aria-label="Page progress"><i class="on"></i><i></i><i></i><i></i></div>
+  <script src="script.js"></script>
+</body>
+</html>
